@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="H-3D is the DATE 2027 workshop on design automation for heterogeneous 3D integration, taking place on 24 March in Dresden, Germany.">
+  <meta name="theme-color" content="#ffffff">
+  <title>H-3D Workshop · DATE 2027</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./website-data.js"></script>
+  <script defer src="./program-data.js"></script>
+  <script defer src="./script.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="H-3D Workshop home">
+        <span class="logo-frame"><img src="./assets/images/h3d-logo-three-tone.png" alt="" width="2172" height="724"></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="workshop-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="workshop-nav" aria-label="Workshop sections">
+        <a href="#about">About</a>
+        <a href="#cfp" aria-label="Call for Contributions">CfP</a>
+        <a href="#topics">Topics</a>
+        <a href="#dates">Dates &amp; Submission</a>
+        <a href="#submission">Submission Guidelines</a>
+        <a href="#program">Schedule</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#program-committee">Program Committee</a>
+        <a href="#organizers">Organizers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div>
+          <div class="hero-brand">
+            <h1 class="visually-hidden" id="title">H-3D · DATE 2027 Workshop</h1>
+            <div class="logo-frame"><img src="./assets/images/h3d-logo-three-tone.png" alt="" width="2172" height="724"></div>
+          </div>
+          <p class="subtitle">Design Automation for Heterogeneous 3D Integration</p>
+          <dl class="event-details">
+            <div><dt>Date</dt><dd><time id="event-start" datetime="2027-03-24T08:30:00+01:00">24 March 2027</time><small>08:30–12:30 CET</small></dd></div>
+            <div><dt>Location</dt><dd>Dresden, Germany<small>Room <abbr title="To be confirmed">TBC</abbr></small></dd></div>
+            <div><dt>Co-located with</dt><dd><a href="https://www.date-conference.com/workshop/w04">DATE 2027</a></dd></div>
+          </dl>
+        </div>
+        <aside class="event-card" aria-label="Workshop dates and countdowns">
+          <div class="countdown-panel">
+            <div class="countdown-group">
+              <p class="countdown-title" id="submission-countdown-title">Submission Deadline</p>
+              <div class="countdown" id="submission-countdown" role="group" aria-labelledby="submission-countdown-title" hidden>
+                <div><span data-unit="days">00</span><small>Days</small></div>
+                <div><span data-unit="hours">00</span><small>Hours</small></div>
+                <div><span data-unit="minutes">00</span><small>Minutes</small></div>
+                <div><span data-unit="seconds">00</span><small>Seconds</small></div>
+              </div>
+              <p class="countdown-message" id="submission-countdown-message"><abbr title="To be confirmed">TBC</abbr></p>
+            </div>
+            <div class="countdown-group event-countdown-group">
+              <p class="countdown-title" id="event-countdown-title">Countdown to the Workshop</p>
+              <div class="countdown" id="event-countdown" role="group" aria-labelledby="event-countdown-title" hidden>
+                <div><span data-unit="days">00</span><small>Days</small></div>
+                <div><span data-unit="hours">00</span><small>Hours</small></div>
+                <div><span data-unit="minutes">00</span><small>Minutes</small></div>
+                <div><span data-unit="seconds">00</span><small>Seconds</small></div>
+              </div>
+              <p class="countdown-message" id="countdown-message">24 March 2027 at 08:30 CET</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2>About the Workshop</h2>
+        <div class="section-body">
+          <p>H-3D is the first edition of an industry–academic workshop on design automation for heterogeneous multi-die 3D systems. It addresses the design challenges of integrating chiplets, high-bandwidth memory (HBM), and technologies such as hybrid bonding and co-packaged optical I/O. The workshop spans system planning and die partitioning through package co-design, physical implementation, and signoff. Held in conjunction with <strong>DATE 2027</strong>, H-3D brings together researchers and practitioners in EDA, system architecture, and advanced packaging to discuss how LogicFolding and system technology co-optimization (STCO) connect architectural choices with physical constraints, and how open design flows and benchmarks can support reproducible evaluation of performance, power, area, and thermal trade-offs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="cfp">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Call for Contributions</h2>
+          <a class="button primary" href="./assets/documents/H3D-2027-CfP.pdf" target="_blank" rel="noopener noreferrer">View CfP (PDF)</a>
+        </div>
+        <div class="section-body">
+          <p>H-3D invites researchers and practitioners from academia and industry to submit two-page extended abstracts on design automation for heterogeneous 3D integration. Contributions may present research results, work in progress, position statements, benchmarks, EDA tools and design flows, or industrial case studies. The half-day program includes a keynote, invited talks, contributed oral and poster presentations, and a panel. See the <a href="#submission">Submission Guidelines</a> for formatting and review details.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="topics">
+      <div class="wrap">
+        <h2>Topics of Interest</h2>
+        <div class="topic-card">
+          <ul class="topic-list">
+            <li>System-level 3D-IC planning, die/tier partitioning, system-technology co-optimization (STCO), and design-technology co-optimization (DTCO)</li>
+            <li>LogicFolding-inspired optimization, including logic topology transformation, logic-depth and signal-propagation-path optimization, interconnect-aware logic mapping, and co-optimization of logic structures with 3D integration and physical design constraints</li>
+            <li>Multi-die floorplanning, bump planning, placement, routing, and package/substrate co-design</li>
+            <li>Die-to-die interfaces and vertical interconnects, including UCIe, TSVs, micro-bumps, hybrid bonding, and RDL/interposer routing</li>
+            <li>Inter-die parasitic extraction, static timing analysis, clocking, signal integrity, and timing closure</li>
+            <li>Power-delivery-network design, IR-drop and electromigration analysis, electro-thermal co-simulation, and thermal-mechanical stress</li>
+            <li>Logic-on-logic and logic-memory stacking, active interposers, silicon bridges, and co-packaged optical I/O</li>
+            <li>Multi-die physical verification and signoff, including assembly DRC/LVS, test access, reliability, yield, and manufacturing handoff</li>
+            <li>Open-source 3D/multi-die implementation flows, common databases and APIs, PDK/3DK interfaces, and tool interoperability</li>
+            <li>Open multi-die benchmarks, reference designs, QoR metrics, and reproducible PPA/thermal evaluation, including assessment of logic restructuring, interconnect efficiency, and cross-layer co-optimization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="dates">
+      <div class="wrap">
+        <h2>Important Dates and Submission</h2>
+        <div class="date-grid">
+          <dl class="date-list">
+            <div><dt>Submission deadline</dt><dd id="submission-date"><abbr title="To be confirmed">TBC</abbr></dd></div>
+            <div><dt>Acceptance notification</dt><dd id="notification-date"><abbr title="To be confirmed">TBC</abbr></dd></div>
+            <div><dt>Workshop</dt><dd><time datetime="2027-03-24">24 March 2027</time></dd></div>
+          </dl>
+          <aside class="side-card" aria-labelledby="submission-card-title">
+            <h3 id="submission-card-title">Submission</h3>
+            <p id="submission-status">Submission portal <abbr title="To be confirmed">TBC</abbr></p>
+            <a class="button primary" id="submission-link" hidden>Open submission portal</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="submission">
+      <div class="wrap">
+        <h2>Submission Guidelines</h2>
+        <div class="guidelines-card">
+          <ul class="guidelines">
+            <li>Submit a two-page extended abstract in English, excluding references, as a double-column PDF. Include the authors’ names and affiliations.</li>
+            <li>Submissions will undergo single-blind review, with at least two reviews per submission.</li>
+            <li>At least one author per accepted contribution is expected to attend and present.</li>
+            <li>The workshop is non-archival. Materials may be shared with the authors’ approval.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="program">
+      <div class="wrap">
+        <h2>Workshop Schedule</h2>
+        <p class="schedule-note" id="schedule-note">Preliminary schedule for 24 March 2027. All times are CET.</p>
+        <div class="schedule-card" id="schedule-card" hidden>
+          <table aria-describedby="schedule-note">
+            <thead><tr><th scope="col">Time</th><th scope="col">Program</th></tr></thead>
+            <tbody id="schedule-list"></tbody>
+          </table>
+        </div>
+        <noscript><p>The workshop runs from 08:30 to 12:30 CET. See the <a href="https://www.date-conference.com/workshop/w04">DATE listing</a> for programme updates.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section compact" id="speakers">
+      <div class="wrap">
+        <h2>Speakers</h2>
+        <p class="pending-card" id="speaker-status"><abbr title="To be confirmed">TBC</abbr></p>
+        <ul class="name-list" id="speaker-list" hidden></ul>
+      </div>
+    </section>
+
+    <section class="section compact soft-section" id="program-committee">
+      <div class="wrap">
+        <h2>Program Committee</h2>
+        <p class="pending-card" id="committee-status">The program committee will be announced.</p>
+        <ul class="name-list" id="committee-list" hidden></ul>
+      </div>
+    </section>
+
+    <section class="section" id="organizers">
+      <div class="wrap">
+        <h2>Organizers</h2>
+        <div class="organizer-groups">
+          <h3>Workshop Co-Chairs</h3>
+          <ul class="name-list">
+            <li><span class="person-mark" aria-hidden="true">SL</span><div><strong>Sung-Kyu Lim</strong><span>University of Southern California</span></div></li>
+            <li><span class="person-mark" aria-hidden="true">US</span><div><strong>Ulf Schlichtmann</strong><span>Technical University of Munich</span></div></li>
+          </ul>
+          <h3>Workshop Organizers</h3>
+          <ul class="name-list">
+            <li><span class="person-mark" aria-hidden="true">TT</span><div><strong>Tsun-Ming Tseng</strong><span>Technical University of Munich</span></div></li>
+            <li><span class="person-mark" aria-hidden="true">ML</span><div><strong>Meng Lian</strong><span>Technical University of Munich</span></div></li>
+            <li class="organizer-profile" tabindex="0">
+              <span class="person-mark" aria-hidden="true">ZL</span>
+              <div>
+                <strong><a href="https://fr.linkedin.com/in/zheng-li-99233a2b" target="_blank" rel="noopener noreferrer">Zheng Li</a></strong>
+                <span>Huawei Europe</span>
+                <div class="organizer-bio">
+                  <p>Zheng Li is a senior R&amp;D and innovation leader with 20 years of international experience in computing architecture, AI, industrial software, and strategic research management. He received his PhD from INRIA, where his research focused on processor architecture and parallel programming models. He later held senior research positions at INRIA and IRT SystemX, contributing to multicore processor architecture and safety-critical real-time systems. Since 2017, Dr. Li has been with Huawei’s European Research Institute, where he leads innovation and academic development and supports strategic collaboration with leading research communities.</p>
+                </div>
+              </div>
+            </li>
+            <li class="organizer-profile" tabindex="0">
+              <span class="person-mark" aria-hidden="true">ST</span>
+              <div>
+                <strong><a href="https://www.linkedin.com/in/sajjad-tamimi/" target="_blank" rel="noopener noreferrer">Sajjad Tamimi</a></strong>
+                <span>Huawei Europe</span>
+                <a class="profile-email" href="mailto:sajjad.tamimi@gmail.com">sajjad.tamimi@gmail.com</a>
+                <div class="organizer-bio">
+                  <p>Sajjad Tamimi is a Senior R&amp;D Engineer at Huawei, where he works on AI hardware and accelerators, computer architecture, memory systems and data movement, and HW/SF co-design. Before joining Huawei, he was a postdoctoral researcher at TU Darmstadt, Germany, working on data-intensive systems, PCIe/CXL/CCIX interconnects, smart storage, and FPGA-based acceleration. He received his Ph.D. in Computer Science with highest distinction (summa cum laude) from TU Darmstadt in 2025. His publications have appeared in IEEE and ACM journals and conference proceedings, two of which have received HiPEAC Paper Awards.</p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact soft-section" id="contact">
+      <div class="wrap contact-card">
+        <div class="section-body">
+          <h2>Contact</h2>
+          <p>For questions about the workshop, please contact the organizing team at <a href="mailto:h3d.workshop@gmail.com">h3d.workshop@gmail.com</a>.</p>
+        </div>
+        <a class="button primary" href="mailto:h3d.workshop@gmail.com">h3d.workshop@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>H-3D Workshop · DATE 2027</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
