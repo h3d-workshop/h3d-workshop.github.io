@@ -60,7 +60,10 @@ function showCountdown(countdownId, messageId, dateTime) {
 
 showCountdown("event-countdown", "countdown-message", document.getElementById("event-start").dateTime);
 if (websiteData.submissionDeadline) {
-  document.getElementById("submission-countdown-message").textContent = websiteData.submissionDeadline;
+  const message = document.getElementById("submission-countdown-message");
+  message.textContent = websiteData.submissionDeadline;
+  message.hidden = false;
+  document.getElementById("submission-countdown").hidden = true;
   showCountdown("submission-countdown", "submission-countdown-message", websiteData.submissionDeadlineIso);
 }
 
@@ -78,30 +81,33 @@ if (websiteData.submissionUrl) {
   document.getElementById("submission-status").hidden = true;
 }
 
-const scheduleList = document.getElementById("schedule-list");
-for (const item of programData.schedule) {
-  const row = document.createElement("tr");
-  if (item.kind === "break") row.classList.add("schedule-break");
-  const time = document.createElement("th");
-  time.scope = "row";
-  time.className = "schedule-time";
-  time.textContent = item.time;
+if (programData.schedule.length) {
+  const schedule = document.getElementById("schedule-template").content.cloneNode(true);
+  const scheduleList = schedule.querySelector("tbody");
+  for (const item of programData.schedule) {
+    const row = document.createElement("tr");
+    if (item.kind === "break") row.classList.add("schedule-break");
+    const time = document.createElement("th");
+    time.scope = "row";
+    time.className = "schedule-time";
+    time.textContent = item.time;
 
-  const content = document.createElement("td");
-  const title = document.createElement("strong");
-  title.textContent = item.title;
-  content.append(title);
+    const content = document.createElement("td");
+    const title = document.createElement("strong");
+    title.textContent = item.title;
+    content.append(title);
 
-  if (item.detail) {
-    const detail = document.createElement("span");
-    detail.textContent = item.detail;
-    content.append(detail);
+    if (item.detail) {
+      const detail = document.createElement("span");
+      detail.textContent = item.detail;
+      content.append(detail);
+    }
+
+    row.append(time, content);
+    scheduleList.append(row);
   }
-
-  row.append(time, content);
-  scheduleList.append(row);
+  document.getElementById("schedule-status").replaceWith(schedule);
 }
-document.getElementById("schedule-card").hidden = !programData.schedule.length;
 
 for (const [section, people] of [["speaker", programData.speakers], ["committee", programData.committee]]) {
   if (!people.length) continue;
