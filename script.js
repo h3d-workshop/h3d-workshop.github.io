@@ -21,21 +21,18 @@ document.querySelector(".site-header").addEventListener("keydown", (event) => {
   }
 });
 
-function showCountdown(countdownId, messageId, dateTime) {
+function showCountdown(countdownId, dateTime, fallback = null) {
   const start = Date.parse(dateTime);
   if (!Number.isFinite(start)) return;
 
   const countdown = document.getElementById(countdownId);
-  const message = document.getElementById(messageId);
   const units = countdown.querySelectorAll("[data-unit]");
 
   function update() {
     const secondsLeft = Math.ceil((start - Date.now()) / 1000);
-    if (secondsLeft <= 0) {
-      countdown.hidden = true;
-      message.hidden = false;
-      return false;
-    }
+    countdown.hidden = secondsLeft <= 0;
+    if (fallback) fallback.hidden = !countdown.hidden;
+    if (countdown.hidden) return false;
 
     const values = [
       Math.floor(secondsLeft / 86400),
@@ -46,8 +43,6 @@ function showCountdown(countdownId, messageId, dateTime) {
     units.forEach((unit, index) => {
       unit.textContent = String(values[index]).padStart(2, "0");
     });
-    countdown.hidden = false;
-    message.hidden = true;
     return true;
   }
 
@@ -58,21 +53,8 @@ function showCountdown(countdownId, messageId, dateTime) {
   }
 }
 
-showCountdown("event-countdown", "countdown-message", document.getElementById("event-start").dateTime);
-if (websiteData.submissionDeadline) {
-  const message = document.getElementById("submission-countdown-message");
-  message.textContent = websiteData.submissionDeadline;
-  message.hidden = false;
-  document.getElementById("submission-countdown").hidden = true;
-  showCountdown("submission-countdown", "submission-countdown-message", websiteData.submissionDeadlineIso);
-}
-
-for (const [id, label] of [
-  ["submission-date", websiteData.submissionDeadline],
-  ["notification-date", websiteData.acceptanceNotification],
-]) {
-  if (label) document.getElementById(id).textContent = label;
-}
+showCountdown("event-countdown", document.getElementById("event-start").dateTime, document.getElementById("countdown-message"));
+showCountdown("submission-countdown", document.getElementById("submission-deadline").dateTime);
 
 if (websiteData.submissionUrl) {
   const link = document.getElementById("submission-link");

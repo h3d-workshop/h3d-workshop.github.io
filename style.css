@@ -50,13 +50,13 @@ section[id] { scroll-margin-top: 5.7rem; }
 .site-header { position: sticky; z-index: 2; top: 0; background: #fff; border-bottom: 1px solid var(--line); }
 .header-inner { width: min(100% - 3rem, 82.5rem); min-height: 5.125rem; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
 .brand { display: block; flex: none; }
-.logo-frame { display: block; position: relative; overflow: hidden; aspect-ratio: 1444 / 541; }
+.logo-frame { display: block; position: relative; overflow: hidden; aspect-ratio: 1718 / 643; }
 /* Frame the visible artwork while retaining the original transparent PNG. */
 .logo-frame img {
   position: absolute;
-  top: -21.81%;
-  left: -25.62%;
-  width: 150.42%;
+  top: -17.88%;
+  left: -9.95%;
+  width: 119.50%;
   height: auto;
 }
 .brand .logo-frame { width: clamp(7.25rem, 12vw, 9.5rem); }
@@ -96,6 +96,7 @@ nav a:hover { color: var(--blue); text-decoration: underline; }
 .countdown-group { text-align: center; padding: .38rem 0 .22rem; }
 .countdown-group + .countdown-group { border-top: 1px solid var(--line); padding-top: .92rem; margin-top: .75rem; }
 .countdown-title { margin-bottom: .65rem; font-weight: 760; }
+.deadline-countdown-title { color: var(--dark-blue); font-size: .9rem; letter-spacing: .045em; }
 .countdown { max-width: 23rem; margin-inline: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .45rem; }
 .countdown > div { display: grid; justify-items: center; gap: .32rem; }
 .countdown span[data-unit] {
@@ -113,6 +114,7 @@ nav a:hover { color: var(--blue); text-decoration: underline; }
   line-height: 1;
 }
 .countdown small { color: var(--muted); font-size: .875rem; }
+.deadline-caption { margin-top: .66rem; color: var(--muted); font: 600 .85rem/1.45 var(--mono); }
 .countdown-message { display: grid; place-items: center; min-height: 3.8rem; color: var(--muted); font-weight: 650; }
 
 .section { padding-block: clamp(2.65rem, 5.85vw, 4.65rem); }
