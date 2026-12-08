@@ -50,13 +50,13 @@ section[id] { scroll-margin-top: 5.7rem; }
 .site-header { position: sticky; z-index: 2; top: 0; background: #fff; border-bottom: 1px solid var(--line); }
 .header-inner { width: min(100% - 3rem, 82.5rem); min-height: 5.125rem; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; }
 .brand { display: block; flex: none; }
-.logo-frame { display: block; position: relative; overflow: hidden; aspect-ratio: 1718 / 643; }
+.logo-frame { display: block; position: relative; overflow: hidden; aspect-ratio: 1726 / 662; }
 /* Frame the visible artwork while retaining the original transparent PNG. */
 .logo-frame img {
   position: absolute;
-  top: -17.88%;
-  left: -9.95%;
-  width: 119.50%;
+  top: -15.56%;
+  left: -9.04%;
+  width: 119%;
   height: auto;
 }
 .brand .logo-frame { width: clamp(7.25rem, 12vw, 9.5rem); }
