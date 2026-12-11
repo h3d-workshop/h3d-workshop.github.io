@@ -196,7 +196,6 @@ tbody td span { color: var(--muted); }
 }
 .organizer-profile:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .organizer-profile > div { min-width: 0; }
-.organizer-profile .profile-email { font-size: .94rem; overflow-wrap: anywhere; }
 .organizer-bio {
   display: grid;
   grid-template-rows: 0fr;
